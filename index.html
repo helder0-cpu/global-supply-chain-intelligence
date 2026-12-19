@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Supply Chain Intelligence</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>Global Supply Chain Intelligence</h1>
+  <p class="subtitle">Economic competitiveness &amp; supply chain resilience — real World Bank data</p>
+  <p class="meta" id="meta"></p>
+</header>
+
+<main>
+  <section id="brazil-card" class="card highlight"></section>
+
+  <section class="card">
+    <h2>Supply Chain Resilience Index — ranking</h2>
+    <p class="note">Score 0–100. Components: logistics (LPI) 30%, trade openness 20%
+      (capped at 120% of GDP), high-technology exports 20%, manufacturing 15%,
+      internet users 15%. Each component is min-max normalised across these
+      10 countries. See README for the full methodology and limitations.</p>
+    <div id="ranking-chart"></div>
+  </section>
+
+  <section class="card">
+    <h2>Component scores</h2>
+    <div id="components-chart"></div>
+    <div class="legend" id="components-legend"></div>
+  </section>
+
+  <section class="card">
+    <h2>Indicators (raw values)</h2>
+    <p class="note">Most recent value per country inside a recent window;
+      the year range is shown per indicator and every cell's year is in data/indicators.csv. “—” means the World Bank has no value; nothing is estimated.</p>
+    <div class="table-wrap"><table id="indicators-table"></table></div>
+  </section>
+</main>
+
+<footer>
+  <p>Source: World Bank API v2 — World Development Indicators
+    (<a href="https://api.worldbank.org">api.worldbank.org</a>).
+    Regenerate the data with <code>python3 src/collect.py</code>.</p>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

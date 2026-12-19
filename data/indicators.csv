@@ -1,0 +1,81 @@
+country_code,country,indicator_code,indicator,year,value
+ARG,Argentina,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,2.8
+BRA,Brazil,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,3.2
+CHL,Chile,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,3.0
+CHN,China,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,3.7
+DEU,Germany,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,4.1
+IND,India,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,3.4
+MEX,Mexico,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,2.9
+USA,United States,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,3.8
+VNM,Vietnam,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,3.3
+ZAF,South Africa,LP.LPI.OVRL.XQ,Logistics performance index: Overall (1=low to 5=high),2022,3.7
+ARG,Argentina,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,30.3477906782891
+BRA,Brazil,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,35.2914822615074
+CHL,Chile,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,64.984377042281
+CHN,China,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,37.9563878652794
+DEU,Germany,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,77.9662494950008
+IND,India,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,46.6671285681861
+MEX,Mexico,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,80.678944347017
+USA,United States,NE.TRD.GNFS.ZS,Trade (% of GDP),2024,25.0160172978284
+VNM,Vietnam,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,190.336808817292
+ZAF,South Africa,NE.TRD.GNFS.ZS,Trade (% of GDP),2025,57.6005256746224
+ARG,Argentina,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,3.79269286874025
+BRA,Brazil,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,11.2150070769434
+CHL,Chile,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,9.32029207444023
+CHN,China,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,26.7290103127882
+DEU,Germany,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,18.8110283655676
+IND,India,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,20.4141814565831
+MEX,Mexico,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,28.697557275382
+USA,United States,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,26.5019241179886
+VNM,Vietnam,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2023,44.256885251682
+ZAF,South Africa,TX.VAL.TECH.MF.ZS,High-technology exports (% of manufactured exports),2025,5.2154398739916
+ARG,Argentina,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,13.4261904204
+BRA,Brazil,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,11.7722632755736
+CHL,Chile,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,8.95351962627781
+CHN,China,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,24.7344421687689
+DEU,Germany,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,17.3806270158575
+IND,India,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,13.5234340415156
+MEX,Mexico,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,19.9925555648823
+USA,United States,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2024,9.88312756909487
+VNM,Vietnam,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,24.5280159649268
+ZAF,South Africa,NV.IND.MANF.ZS,"Manufacturing, value added (% of GDP)",2025,11.4448220130122
+ARG,Argentina,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,89.66715228
+BRA,Brazil,IT.NET.USER.ZS,Individuals using the Internet (% of population),2025,84.92315026
+CHL,Chile,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,95.590243
+CHN,China,IT.NET.USER.ZS,Individuals using the Internet (% of population),2025,91.8
+DEU,Germany,IT.NET.USER.ZS,Individuals using the Internet (% of population),2025,94.58132765
+IND,India,IT.NET.USER.ZS,Individuals using the Internet (% of population),2025,70.0
+MEX,Mexico,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,83.12233799
+USA,United States,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,94.69380188
+VNM,Vietnam,IT.NET.USER.ZS,Individuals using the Internet (% of population),2025,87.12
+ZAF,South Africa,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,78.35759735
+ARG,Argentina,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,15.5316584156849
+BRA,Brazil,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,17.8207228961707
+CHL,Chile,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,34.5635609348334
+CHN,China,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,21.0711983566927
+DEU,Germany,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,40.0904914442646
+IND,India,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,22.2061915674267
+MEX,Mexico,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,39.6046542677511
+USA,United States,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2024,10.97469647515
+VNM,Vietnam,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,98.2444078637672
+ZAF,South Africa,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),2025,29.8537516248355
+ARG,Argentina,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,14.8161322626042
+BRA,Brazil,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,17.4707593653367
+CHL,Chile,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,30.4208161074476
+CHN,China,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,16.8851895085867
+DEU,Germany,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,37.8757580507361
+IND,India,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,24.4609370007594
+MEX,Mexico,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,41.0742900792659
+USA,United States,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2024,14.0413208226783
+VNM,Vietnam,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,92.0924009535244
+ZAF,South Africa,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),2025,27.7467740497869
+ARG,Argentina,NY.GDP.MKTP.CD,GDP (current US$),2025,685206867644.208
+BRA,Brazil,NY.GDP.MKTP.CD,GDP (current US$),2025,2279920092492.13
+CHL,Chile,NY.GDP.MKTP.CD,GDP (current US$),2025,357371159574.862
+CHN,China,NY.GDP.MKTP.CD,GDP (current US$),2025,19498039388042.6
+DEU,Germany,NY.GDP.MKTP.CD,GDP (current US$),2025,5118495916654.89
+IND,India,NY.GDP.MKTP.CD,GDP (current US$),2025,3908963178796.46
+MEX,Mexico,NY.GDP.MKTP.CD,GDP (current US$),2025,1835039399229.88
+USA,United States,NY.GDP.MKTP.CD,GDP (current US$),2025,30769700000000.0
+VNM,Vietnam,NY.GDP.MKTP.CD,GDP (current US$),2025,514697215171.937
+ZAF,South Africa,NY.GDP.MKTP.CD,GDP (current US$),2025,449658292723.544

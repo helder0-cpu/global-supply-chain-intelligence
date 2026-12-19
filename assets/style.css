@@ -1,0 +1,44 @@
+:root {
+  --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --muted: #94a3b8;
+  --accent: #38bdf8; --brazil: #facc15; --border: #334155;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 24px 16px 40px; background: var(--bg); color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+header, main, footer { max-width: 960px; margin: 0 auto; }
+h1 { margin: 0 0 4px; font-size: 1.7rem; }
+h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.subtitle { margin: 0; color: var(--accent); }
+.meta, .note, footer { color: var(--muted); font-size: .88rem; }
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; padding: 18px; margin: 16px 0;
+}
+.card.highlight { border-color: var(--brazil); }
+.card.highlight .big { font-size: 2rem; font-weight: 700; color: var(--brazil); }
+.bar-row {
+  display: grid; grid-template-columns: 130px 1fr 52px; gap: 10px;
+  align-items: center; margin: 6px 0; font-size: .92rem;
+}
+.bar-track { background: #0b1220; border-radius: 6px; height: 20px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--accent); border-radius: 6px; }
+.bar-row.brazil .bar-fill { background: var(--brazil); }
+.bar-row.brazil .bar-label { font-weight: 700; }
+.bar-value { text-align: right; font-variant-numeric: tabular-nums; }
+.stack { display: flex; height: 18px; border-radius: 5px; overflow: hidden; background: #0b1220; }
+.stack > div { height: 100%; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: .85rem; color: var(--muted); }
+.legend span::before {
+  content: ""; display: inline-block; width: 11px; height: 11px;
+  border-radius: 3px; margin-right: 6px; background: var(--c);
+}
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+th, td { padding: 7px 9px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+tr.brazil td { color: var(--brazil); font-weight: 600; }
+a { color: var(--accent); }
+code { background: #0b1220; padding: 1px 5px; border-radius: 4px; }
+@media (max-width: 560px) { .bar-row { grid-template-columns: 92px 1fr 46px; } }
